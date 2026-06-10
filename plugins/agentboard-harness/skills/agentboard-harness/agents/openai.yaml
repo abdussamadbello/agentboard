@@ -1,0 +1,8 @@
+interface:
+  display_name: "AgentBoard Harness"
+  short_description: "Drive AgentBoard workflows from Codex"
+  brand_color: "#2563EB"
+  default_prompt: "Use $agentboard-harness to turn this PRD into AgentBoard artifacts, issues, and implementation runs."
+
+policy:
+  allow_implicit_invocation: true
