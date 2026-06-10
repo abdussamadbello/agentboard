@@ -45,6 +45,8 @@ Extracted text is written under `sources/extracted/` as an `extracted_prd` artif
 
 Open `http://127.0.0.1:8787` to view projects, issue counts, artifacts, runs, and change requests.
 
+![AgentBoard project dashboard](screenshots/agentboard-project-desktop.png)
+
 The dashboard also exposes browser actions for:
 
 - Analyze, clarify, design, and plan.

@@ -2,17 +2,14 @@
 .agentboard/
 
 # Build outputs
-agentboard
-agentboard.exe
+/agentboard
+/agentboard.exe
 *.test
 *.out
 coverage.out
 dist/
 build/
 tmp/
-
-# Generated screenshots and captures
-screenshots/
 
 # Logs and local environment
 *.log
